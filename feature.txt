@@ -1,2 +1,2 @@
 This file is created in the feature branch.
-Practising Git branch and merge operations.
+This line is changed in feature branch.
