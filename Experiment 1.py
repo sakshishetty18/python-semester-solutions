@@ -40,3 +40,5 @@ coordinates = [[i, j, k]
 
 print("Coordinates:")
 print(coordinates)
+
+# Practising Git diff command
